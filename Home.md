@@ -58,6 +58,8 @@ Now rename «Child» GameObject of the «New Prefab» prefab to «A Child» and 
 
 There is three property override modes: Default, Keep and Ignore. Default mode mean that overridden property can be reseted to prefab value if parent prefab changes this property to the same value. For example if you rename «A Child» GameObject of «New Prefab» to «The Child», than «New Prefab_Child» wont override this property in future and will apply changes to this property if Parent prefab change it. So we will do that. Change «A Prefab» name to «The Prefab» and Apply changes to «New Prefab».
 
+
+***
 ![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/14.png)
 
 And than change name to «Child» and apply «New Prefab».
@@ -76,6 +78,7 @@ Any nested prefab instance can be disabled, to prevent changes of the current in
 
 ![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/17.png)
 
-Imported Models
+#Imported Models
+
 Any imported model will behave like nested prefabs. This mean that you can nest you model, inside another prefab, or inherit from it. After reimport all instances of you model will be updated. This future have one limitation: All the bones of your model must have unique names. This is because it is the only way to determine the hierarchical changes.
 Also you can disable this feature in Preferences window(Unity → Preferences → Prefab Evolution).

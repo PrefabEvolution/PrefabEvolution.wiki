@@ -1,41 +1,50 @@
 #Prefab Evolution.
 
 To allow any prefab to be nested or inherited, just select it in scene, and click «Allow this prefab to be nested» in Inspector window.
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/1.png)
 
 Now this prefab can be nested in another prefab. Green cube icon after prefab in Hierarch window shows that all changes applied to this prefab will be propagated to all nested instances of this prefab, when you click Apply button in Inspector window.
 
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/2.png)
 You can click on the green cube in Hierarchy or click Menu button in inspector window to show menu.
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/3.png)
 Click «Create Child» menu item to create prefab that will be inherited from current prefab. This prefab will apear in your project with «_Child» prefix and also will be instantiated in the scene.
 
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/4.png)
 
 «Child» prefabs are just like nested prefabs, and they will receive all changed applied to theirs parent. Also «Child» prefabs have button with name of its parent, click on it parent prefab will be highlighted in Project window.
 
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/5.png)
 
 
 Now lets place in «New Prefab» new GameObject and click «Apply» button in inspector, or in prefab menu. This changes will be applied to the child prefab.
 
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/6.png)
 Lets create a normal prefab, put «New Prefab_Child» inside it, and click «Apply» button.
 
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/7.png)
 Yellow cube show that this is a nested prefab, and any changes applied to this instance will not affect another instances of «New Prefab_Child», but will be overridden. You can make any changes to nested instance or to the child prefabs. For example you can create or remove new Game Objects or Components, or also you can change parent transforms of any object inside this instance.
+
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/8.png)
+
 Lets place new «Proxy» Game Object in «New Prefab_Child» instance, and place «GameObject» as child.
+
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/9.png)
 
 Now lets rename «GameObject» inside «New Prefab» to «Child», and apply changes to «New Prefab». All instances of «GameObject» change theirs names to «Child». As you can see that «Proxy» GameObject still inside «New Prefab_Child» instance, and «Child» still child of the «Proxy» GameObject.
 
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/10.png)
 
 Now put new GameObject to the «Child» GameObject of «New Prefab_Child» and Apply changes to «New Prefab_Child». The GameObject will appear on nested instance of «New Prefab_Child», but, obviously, not on «New Prefab», because «New Prefab_Child» just extend «New Prefab» and can't apply any changes to their parent. Also nested prefab instances can't apply changes to theirs prefabs.
 
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/11.png)
 Place instance of «New Prefab» inside «Compoud Prefab» and apply changes to «Compoud Prefab»
+
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/12.png)
 
 Than rename «Child» GameObject of «New Prefab_Child» prefab to «The Child», and Apply changes to «New Prefab_Child» prefab.
 
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/13.png)
 
 
 
@@ -46,6 +55,7 @@ Than rename «Child» GameObject of «New Prefab_Child» prefab to «The Child»
 Now name property of the child object of prefab «New Prefab_Child» is marked as modified, and you can see this in Inspector window.
 
 
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/14.png)
 
 Now rename «Child» GameObject of the «New Prefab» prefab to «A Child» and Apply changes to «New Prefab» prefab. As you can see changes was applied only to nested instance of «New Prefab» inside «Compoud Prefab» but not on «New Prefab_Child». Because «New Prefab_Child» is override property.
 
@@ -56,7 +66,7 @@ Now rename «Child» GameObject of the «New Prefab» prefab to «A Child» and 
 
 
 
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/15.png)
 
 
 
@@ -64,8 +74,11 @@ Now rename «Child» GameObject of the «New Prefab» prefab to «A Child» and 
 
 There is three property override modes: Default, Keep and Ignore. Default mode mean that overridden property can be reseted to prefab value if parent prefab changes this property to the same value. For example if you rename «A Child» GameObject of «New Prefab» to «The Child», than «New Prefab_Child» wont override this property in future and will apply changes to this property if Parent prefab change it. So we will do that. Change «A Prefab» name to «The Prefab» and Apply changes to «New Prefab».
 
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/16.png)
+
 And than change name to «Child» and apply «New Prefab».
 
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/17.png)
 
 «New Prefab_Child» ignore name property override and change name too.
 «Keep» mode — mean that the property will never discard override.
@@ -74,7 +87,7 @@ But properties with «Ignore» mode will always take value from parent prefab, w
 In the prefab menu you can ever see what prefab depends from it.
 
 
-
+![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/18.png)
 
 
 

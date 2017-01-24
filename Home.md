@@ -58,8 +58,6 @@ Now rename «Child» GameObject of the «New Prefab» prefab to «A Child» and 
 
 There is three property override modes: Default, Keep and Ignore. Default mode mean that overridden property can be reseted to prefab value if parent prefab changes this property to the same value. For example if you rename «A Child» GameObject of «New Prefab» to «The Child», than «New Prefab_Child» wont override this property in future and will apply changes to this property if Parent prefab change it. So we will do that. Change «A Prefab» name to «The Prefab» and Apply changes to «New Prefab».
 
-
-***
 ![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/14.png)
 
 And than change name to «Child» and apply «New Prefab».

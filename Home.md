@@ -1,6 +1,7 @@
 #Prefab Evolution.
 ##Available on **Asset Store** <https://www.assetstore.unity3d.com/en/#!/content/17557>
 
+#How to use
 To allow any prefab to be nested or inherited, just select it in scene, and click «Allow this prefab to be nested» in Inspector window.
 
 ![](https://github.com/PrefabEvolution/PrefabEvolution/raw/master/Wiki/ReadmeImages/1.png)
